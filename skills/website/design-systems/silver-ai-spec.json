@@ -1,0 +1,76 @@
+{
+  "name": "silver-ai-spec",
+  "vibe": "editorial print magazine, warm cream paper, surrealist accents",
+  "palette": {
+    "background": "#F5F1EE",
+    "foreground": "#3D2B1F",
+    "accent_primary": "#F24B2E",
+    "accent_secondary": "#C17817",
+    "muted": "#8B7B6E",
+    "white": "#FFFFFF"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "weights": {
+    "display": [700],
+    "body": [400, 500, 600],
+    "mono": [500]
+  },
+  "spacing": {
+    "section_y": "120px",
+    "section_y_mobile": "72px",
+    "container_max": "1100px",
+    "gutter": "24px"
+  },
+  "radius": {
+    "card": "0px",
+    "button": "9999px",
+    "input": "4px"
+  },
+  "type_scale": {
+    "h1_display": {"size": "64px", "size_mobile": "40px", "line": "1.05", "weight": 700, "letter_spacing": "-0.01em"},
+    "h2": {"size": "40px", "size_mobile": "28px", "line": "1.15", "weight": 700},
+    "h3": {"size": "24px", "size_mobile": "20px", "line": "1.25", "weight": 600},
+    "body": {"size": "17px", "line": "1.6", "weight": 400},
+    "small": {"size": "13px", "line": "1.5", "weight": 400},
+    "eyebrow": {"size": "12px", "weight": 500, "letter_spacing": "0.16em", "transform": "uppercase", "mono": true}
+  },
+  "components": {
+    "button_primary": {
+      "background": "accent_primary",
+      "color": "background",
+      "border": "none",
+      "padding": "14px 28px",
+      "font_weight": 500
+    },
+    "button_secondary": {
+      "background": "transparent",
+      "color": "foreground",
+      "border": "1px solid foreground",
+      "padding": "14px 28px",
+      "font_weight": 500
+    },
+    "section_eyebrow": {
+      "color": "accent_primary",
+      "font": "mono",
+      "size": "eyebrow",
+      "margin_bottom": "12px"
+    },
+    "hairline": {
+      "color": "foreground",
+      "width": "1px",
+      "opacity": 0.18
+    }
+  },
+  "principles_focus": [
+    "lead with the payoff",
+    "one promise per page",
+    "concrete nouns",
+    "scannable headers",
+    "no em-dashes",
+    "real trust signals"
+  ]
+}
